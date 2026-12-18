@@ -53,6 +53,4 @@ Mazraedoost, S., & Kim, Y. (2026). Deep-Learning Prediction of Reversed-Phase Li
 
 `Retention Time Prediction` · `Quantitative Structure–Retention Relationship (QSRR)` · `Reversed-Phase Liquid Chromatography (RPLC)` · `Deep Learning (DL)` · `Machine Learning (ML)` · `Systematic Review` · `PRISMA 2020` · `Cheminformatics` · `Chemometrics` · `Molecular Representation` · `METLIN SMRT` · `Graph Neural Networks (GNNs)` · `Transformers` · `Transfer Learning` · `Model Generalizability` · `Data Leakage` · `Scaffold Splitting` · `Risk of Bias` · `Uncertainty Quantification` · `Metabolomics` · `Pharmaceutical Analysis` · `Liquid Chromatography–High-Resolution Mass Spectrometry (LC–HRMS)` · `Compound Identification`
 
-**Researcher:** Sargol Mazraedoost
-
 **Full article:** https://doi.org/10.3390/bioengineering13121537
